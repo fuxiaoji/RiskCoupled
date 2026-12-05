@@ -439,6 +439,8 @@ def baseline_comparison():
     for ax,(metric,title) in zip(axs,metrics):
         ax.axvline(0,color=G,lw=.8,ls="--")
         for y,key in enumerate(labels):
+            if metric=="joint_nll" and key=="direct_long":
+                continue
             for width,mark,color,offset in ((64,"o",B,-.13),(128,"D",T,.13)):
                 row=ref[width,key]
                 if not row[metric]:
