@@ -1,0 +1,226 @@
+{
+  "RiskCoupled_2_20261204/src/analyze.py": {
+    "original_sha256": "55f72f062abfbac35be60358e81baec26ef286976986e8311ef67b46aaf7042f",
+    "staged_sha256": "55f72f062abfbac35be60358e81baec26ef286976986e8311ef67b46aaf7042f"
+  },
+  "RiskCoupled_2_20261204/src/cardinality.py": {
+    "original_sha256": "e2e9174ec3f22b8c33bf3cd0cc31e148f1e8594a3bd3cf27f9ccaafdd77d98c2",
+    "staged_sha256": "e2e9174ec3f22b8c33bf3cd0cc31e148f1e8594a3bd3cf27f9ccaafdd77d98c2"
+  },
+  "RiskCoupled_2_20261204/src/risk_model.py": {
+    "original_sha256": "1910c071811c9eef6e61530488d4c1b9725d2f83658f636507f50fc3412ce16e",
+    "staged_sha256": "1910c071811c9eef6e61530488d4c1b9725d2f83658f636507f50fc3412ce16e"
+  },
+  "RiskCoupled_2_20261204/src/stock_panel.py": {
+    "original_sha256": "f49af28b50f6d8996cb9e55060ebb08c765ceb314706ca7c48f86b0c76b32924",
+    "staged_sha256": "f49af28b50f6d8996cb9e55060ebb08c765ceb314706ca7c48f86b0c76b32924"
+  },
+  "RiskCoupled_3_20261204/src/panels.py": {
+    "original_sha256": "bd0c98729964c7ba668a9dc72ee031e763d8fde1f07759885f76605b824a06af",
+    "staged_sha256": "bd0c98729964c7ba668a9dc72ee031e763d8fde1f07759885f76605b824a06af"
+  },
+  "RiskCoupled_5_20261204/src/risk_eval.py": {
+    "original_sha256": "16ec607bc5321898f5b336d36c8cdb51f37cdbced8a04ea487a7775ec6c8fa93",
+    "staged_sha256": "16ec607bc5321898f5b336d36c8cdb51f37cdbced8a04ea487a7775ec6c8fa93"
+  },
+  "RiskCoupled_5_20261204/src/fit.py": {
+    "original_sha256": "13735515ab40ee3097ab8d5e490e4e6d0c2008dad1a699b86667ad38854b0cfb",
+    "staged_sha256": "13735515ab40ee3097ab8d5e490e4e6d0c2008dad1a699b86667ad38854b0cfb"
+  },
+  "RiskCoupled_5_20261204/src/rc3kernel.py": {
+    "original_sha256": "88c6f6f5d1512b80e6daeb337645017d5de0cbcce219892eb0ee355982178276",
+    "staged_sha256": "88c6f6f5d1512b80e6daeb337645017d5de0cbcce219892eb0ee355982178276"
+  },
+  "RiskCoupled_5_20261204/src/experiment.py": {
+    "original_sha256": "532b2d63ff762b734f36dcd57984ad75f1a22fd1a43a39cc369c891fd5b873bc",
+    "staged_sha256": "532b2d63ff762b734f36dcd57984ad75f1a22fd1a43a39cc369c891fd5b873bc"
+  },
+  "RiskCoupled_5_20261204/src/severity.py": {
+    "original_sha256": "0f802f4525a39f6f87ce8ebab15b26217e658defc24321ad5bd6bda6e0deeb14",
+    "staged_sha256": "0f802f4525a39f6f87ce8ebab15b26217e658defc24321ad5bd6bda6e0deeb14"
+  },
+  "RiskCoupled_5_20261204/src/extreme.py": {
+    "original_sha256": "82549ed153185f6f8f8559058383f6dc6c12cde1ead9b93e2b6562190accc644",
+    "staged_sha256": "82549ed153185f6f8f8559058383f6dc6c12cde1ead9b93e2b6562190accc644"
+  },
+  "RiskCoupled_5_20261204/src/finance.py": {
+    "original_sha256": "3b478f776494890d8df3564f008a89c032caba2a2c6934ab0ebdabf7188020da",
+    "staged_sha256": "3b478f776494890d8df3564f008a89c032caba2a2c6934ab0ebdabf7188020da"
+  },
+  "RiskCoupled_5_20261204/src/continuous.py": {
+    "original_sha256": "d4c1c17145224367f7b84218e0963ff1317efb077173215d413df62796959d9d",
+    "staged_sha256": "d4c1c17145224367f7b84218e0963ff1317efb077173215d413df62796959d9d"
+  },
+  "RiskCoupled_5_20261204/src/stage_train.py": {
+    "original_sha256": "532343e470e49e3ddbc75dd0ffbad18ce50045d048037c5fb9c5fec17ecfe1ea",
+    "staged_sha256": "532343e470e49e3ddbc75dd0ffbad18ce50045d048037c5fb9c5fec17ecfe1ea"
+  },
+  "RiskCoupled_6_20261204/src/deploy.py": {
+    "original_sha256": "44a042f98e88c70a5bcae3c7ac2fa5fc441d24143d88b9a15aba5c29fdd41962",
+    "staged_sha256": "44a042f98e88c70a5bcae3c7ac2fa5fc441d24143d88b9a15aba5c29fdd41962"
+  },
+  "RiskCoupled_6_20261204/src/rc3kernel.py": {
+    "original_sha256": "88c6f6f5d1512b80e6daeb337645017d5de0cbcce219892eb0ee355982178276",
+    "staged_sha256": "88c6f6f5d1512b80e6daeb337645017d5de0cbcce219892eb0ee355982178276"
+  },
+  "RiskCoupled_6_20261204/src/student.py": {
+    "original_sha256": "fe965fd1c4548b676580ddfe7fcc794718293dc7b8b7a3fc08750b7b86769ccc",
+    "staged_sha256": "fe965fd1c4548b676580ddfe7fcc794718293dc7b8b7a3fc08750b7b86769ccc"
+  },
+  "RiskCoupled_6_20261204/src/stage_train.py": {
+    "original_sha256": "532343e470e49e3ddbc75dd0ffbad18ce50045d048037c5fb9c5fec17ecfe1ea",
+    "staged_sha256": "532343e470e49e3ddbc75dd0ffbad18ce50045d048037c5fb9c5fec17ecfe1ea"
+  },
+  "RiskCoupled_6_20261204/src/support.py": {
+    "original_sha256": "19f620902eacf20ce89e11639a4a8e95cf0bb8deefae579194362989ba157a40",
+    "staged_sha256": "19f620902eacf20ce89e11639a4a8e95cf0bb8deefae579194362989ba157a40"
+  },
+  "RiskCoupled_6_20261204/src/terminal.py": {
+    "original_sha256": "1db1ce265f63ed724b666a2e7114045e34cd854ce2519e39157f51714fe00f43",
+    "staged_sha256": "1db1ce265f63ed724b666a2e7114045e34cd854ce2519e39157f51714fe00f43"
+  },
+  "RiskCoupled_6_20261204/src/native.py": {
+    "original_sha256": "6b48f80d8771e1574308fcf4f7be6c342ae9a0158ee460d5abc2e14afc26509f",
+    "staged_sha256": "6b48f80d8771e1574308fcf4f7be6c342ae9a0158ee460d5abc2e14afc26509f"
+  },
+  "RiskCoupled_6_20261204/src/distill.py": {
+    "original_sha256": "e75f6736375b0c79582ac4dc28ce42695a7084cc7dc1cc75aca0ecd870f2a38b",
+    "staged_sha256": "e75f6736375b0c79582ac4dc28ce42695a7084cc7dc1cc75aca0ecd870f2a38b"
+  },
+  "RiskCoupled_6_20261204/src/evaluate.py": {
+    "original_sha256": "515d933fb384ce50d8fa71c3d39728a57b39bcabf1475cdb09fbf2da5d9bd7d0",
+    "staged_sha256": "515d933fb384ce50d8fa71c3d39728a57b39bcabf1475cdb09fbf2da5d9bd7d0"
+  },
+  "RiskCoupled_6_20261204/src/teachers.py": {
+    "original_sha256": "eedf992d6a7a4368421e65ba692c9d48ff1eda096a9c6008f90805f4094f8e92",
+    "staged_sha256": "eedf992d6a7a4368421e65ba692c9d48ff1eda096a9c6008f90805f4094f8e92"
+  },
+  "RiskCoupled_6_20261204/src/count_first.py": {
+    "original_sha256": "0c1b9f23bddf056213225a5e7a8a07fd7474b4b792a298b6f93cae6c19ee5ab7",
+    "staged_sha256": "0c1b9f23bddf056213225a5e7a8a07fd7474b4b792a298b6f93cae6c19ee5ab7"
+  },
+  "RiskCoupled_6_20261204/src/experiment.py": {
+    "original_sha256": "532b2d63ff762b734f36dcd57984ad75f1a22fd1a43a39cc369c891fd5b873bc",
+    "staged_sha256": "532b2d63ff762b734f36dcd57984ad75f1a22fd1a43a39cc369c891fd5b873bc"
+  },
+  "RiskCoupled_6_20261204/src/severity.py": {
+    "original_sha256": "0f802f4525a39f6f87ce8ebab15b26217e658defc24321ad5bd6bda6e0deeb14",
+    "staged_sha256": "0f802f4525a39f6f87ce8ebab15b26217e658defc24321ad5bd6bda6e0deeb14"
+  },
+  "RiskCoupled_6_20261204/src/extreme.py": {
+    "original_sha256": "82549ed153185f6f8f8559058383f6dc6c12cde1ead9b93e2b6562190accc644",
+    "staged_sha256": "82549ed153185f6f8f8559058383f6dc6c12cde1ead9b93e2b6562190accc644"
+  },
+  "RiskCoupled_6_20261204/src/strong_ar.py": {
+    "original_sha256": "5c2f93877f92d9577ce59caf6e2a282b3e74dcd0cd7dc23c96a4fade3d008e66",
+    "staged_sha256": "5c2f93877f92d9577ce59caf6e2a282b3e74dcd0cd7dc23c96a4fade3d008e66"
+  },
+  "RiskCoupled_6_20261204/src/sequential_identity.py": {
+    "original_sha256": "3a4c662f78af30466b3b3d1a76ccb58c4e10a150475d4053f4150df873e42bf9",
+    "staged_sha256": "3a4c662f78af30466b3b3d1a76ccb58c4e10a150475d4053f4150df873e42bf9"
+  },
+  "RiskCoupled_6_20261204/src/continuous.py": {
+    "original_sha256": "d4c1c17145224367f7b84218e0963ff1317efb077173215d413df62796959d9d",
+    "staged_sha256": "d4c1c17145224367f7b84218e0963ff1317efb077173215d413df62796959d9d"
+  },
+  "RiskCoupled_6_20261204/src/finance.py": {
+    "original_sha256": "060fc899155179e8d2621b704e065e042e2aa5db0ef0bacf281eae5ee096dae8",
+    "staged_sha256": "060fc899155179e8d2621b704e065e042e2aa5db0ef0bacf281eae5ee096dae8"
+  },
+  "RiskCoupled_6_20261204/src/summarize_rc.py": {
+    "original_sha256": "9b2f69f9b28f6bbbd0e4a4cf90218b8b7110665208550af8ade3d4535b104d55",
+    "staged_sha256": "9b2f69f9b28f6bbbd0e4a4cf90218b8b7110665208550af8ade3d4535b104d55"
+  },
+  "RiskCoupled_6_20261204/src/rc3paths.py": {
+    "original_sha256": "2fcef209e96dbd09c5da8b97e1673321b2ae750e391acd6e38a0c36450cfd8b5",
+    "staged_sha256": "2fcef209e96dbd09c5da8b97e1673321b2ae750e391acd6e38a0c36450cfd8b5"
+  },
+  "RiskCoupled_6_20261204/src/history_only.py": {
+    "original_sha256": "3feea6181e23bfc4d4f9452622eab9c26b32ae00fb5a9036b596247215664264",
+    "staged_sha256": "3feea6181e23bfc4d4f9452622eab9c26b32ae00fb5a9036b596247215664264"
+  },
+  "RiskCoupled_6_20261204/src/baselines.py": {
+    "original_sha256": "10fb7463884747526dcd00ec9eb6fef5f098fc42e9ab5a3825d3e39ce5efd380",
+    "staged_sha256": "10fb7463884747526dcd00ec9eb6fef5f098fc42e9ab5a3825d3e39ce5efd380"
+  },
+  "RiskCoupled_6_20261204/src/control_tapes.py": {
+    "original_sha256": "9a5420212da404850a750df2c2f9380a86feb1ae8d07822c4f0de805a6ebb79d",
+    "staged_sha256": "9a5420212da404850a750df2c2f9380a86feb1ae8d07822c4f0de805a6ebb79d"
+  },
+  "RiskCoupled_6_20261204/src/scale.py": {
+    "original_sha256": "1aa883e93cba53b0bb88771c9dcf2c48795b8e48e17888bfb129d0c18dcb0755",
+    "staged_sha256": "1aa883e93cba53b0bb88771c9dcf2c48795b8e48e17888bfb129d0c18dcb0755"
+  },
+  "RiskCoupled_6_20261204/src/scale_fit.py": {
+    "original_sha256": "77336078b0835aba32c25c71d89534dd1dfc318567b9c0da8944384fca2b3b2f",
+    "staged_sha256": "77336078b0835aba32c25c71d89534dd1dfc318567b9c0da8944384fca2b3b2f"
+  },
+  "RiskCoupled_7_20261204/src/archive7.py": {
+    "original_sha256": "0db03288895763c58209935b617ee1d8c35203332cdfdce45482d3e27048e831",
+    "staged_sha256": "0db03288895763c58209935b617ee1d8c35203332cdfdce45482d3e27048e831"
+  },
+  "RiskCoupled_7_20261204/src/quota7.py": {
+    "original_sha256": "84b8fcf6d332dea890fcc2e916c088d3b65916183d180ae8c4420f17d8f8454a",
+    "staged_sha256": "84b8fcf6d332dea890fcc2e916c088d3b65916183d180ae8c4420f17d8f8454a"
+  },
+  "RiskCoupled_7_20261204/src/train7.py": {
+    "original_sha256": "ca9b33981cf542bbd5cb81956a14c9a665fb5266885f086d9c7d674f57cf9060",
+    "staged_sha256": "ca9b33981cf542bbd5cb81956a14c9a665fb5266885f086d9c7d674f57cf9060"
+  },
+  "RiskCoupled_7_20261204/src/frozen7.py": {
+    "original_sha256": "0b5112c5695115c7d7766e0d0795da707f8b38f9a1b30e64fc525f5ae2735ce5",
+    "staged_sha256": "0b5112c5695115c7d7766e0d0795da707f8b38f9a1b30e64fc525f5ae2735ce5"
+  },
+  "RiskCoupled_7_20261204/src/eval7.py": {
+    "original_sha256": "1005db20ddab0d8cb81b91934044f19bbb1aac662ae2141c68e7abb0db6a597f",
+    "staged_sha256": "1005db20ddab0d8cb81b91934044f19bbb1aac662ae2141c68e7abb0db6a597f"
+  },
+  "RiskCoupled_7_20261204/src/finance7.py": {
+    "original_sha256": "0166dbab3f8ab607c509caae44fe2a729408264bb2030d8b1ec3052c452f51ad",
+    "staged_sha256": "0166dbab3f8ab607c509caae44fe2a729408264bb2030d8b1ec3052c452f51ad"
+  },
+  "RiskCoupled_7_20261204/src/regrade7.py": {
+    "original_sha256": "a07e9acd724dd93db55773dc4c0e81b6ef536a49201e63d5d007ff047e2558c7",
+    "staged_sha256": "a07e9acd724dd93db55773dc4c0e81b6ef536a49201e63d5d007ff047e2558c7"
+  },
+  "RiskDiffLM_Paper_20261203/revision_final/src/paper_models.py": {
+    "original_sha256": "2ef128511cda30a61893264ae0fab0a59f60348cdd39b28b6075777a0329d2cd",
+    "staged_sha256": "2ef128511cda30a61893264ae0fab0a59f60348cdd39b28b6075777a0329d2cd"
+  },
+  "RiskDiffLM_Paper_20261203/revision_final/src/cn_panel.py": {
+    "original_sha256": "1e2ffbcbca8f653b5d7a17598f04ededf1742eea96a4e3e56ff2cc195aa66ce8",
+    "staged_sha256": "6b65b0404046f095075377f97d5afbd7bbc6ff7aa4baae2ba326720c05494e73"
+  },
+  "RiskDiffLM_Paper_20261203/revision_final/source_snapshot/riskdifflm_phase1/src/models.py": {
+    "original_sha256": "42fdcbef96d15d3c9ee22081bf80f02e245afa0731b1deb454acd1fafd0aad6f",
+    "staged_sha256": "42fdcbef96d15d3c9ee22081bf80f02e245afa0731b1deb454acd1fafd0aad6f"
+  },
+  "RiskDiffLM_Paper_20261203/revision_final/source_snapshot/riskdifflm_phase3/src/models7.py": {
+    "original_sha256": "c717e6ce9f57fee3196a061fe6b70c28e33b528a83698bc760e3e28eaa1cb08a",
+    "staged_sha256": "c717e6ce9f57fee3196a061fe6b70c28e33b528a83698bc760e3e28eaa1cb08a"
+  },
+  "RiskDiffLM_Paper_20261203/revision_final/source_snapshot/riskdifflm_phase5/src/model5.py": {
+    "original_sha256": "2307217d09f401bd5dd6ba83a0fe788c16490a07fa320390040fbf804c832201",
+    "staged_sha256": "2307217d09f401bd5dd6ba83a0fe788c16490a07fa320390040fbf804c832201"
+  },
+  "RiskDiffLM_Paper_20261203/revision_final/source_snapshot/riskdifflm_phase5/src/coupling5.py": {
+    "original_sha256": "4d53cd1ff6bd03f13bbb60297dfd6728ba602dff13a6e05644690278971e1bf6",
+    "staged_sha256": "4d53cd1ff6bd03f13bbb60297dfd6728ba602dff13a6e05644690278971e1bf6"
+  },
+  "RiskDiffLM_Paper_20261203/revision_final/source_snapshot/riskdifflm_phase5/src/mixture5.py": {
+    "original_sha256": "f5888523775a57a430599fb529356a8fdb8422e1d6b75c3521727edfa599bd9f",
+    "staged_sha256": "f5888523775a57a430599fb529356a8fdb8422e1d6b75c3521727edfa599bd9f"
+  },
+  "RiskDiffLM_Paper_20261203/revision_final/source_snapshot/riskdifflm_phase5/src/hmm5.py": {
+    "original_sha256": "8e3678a609c7d83245f377be4e3f6eef9a4dcf908f60155fc92877576ca322ac",
+    "staged_sha256": "8e3678a609c7d83245f377be4e3f6eef9a4dcf908f60155fc92877576ca322ac"
+  },
+  "RiskDiffLM_Paper_20261203/revision_final/source_snapshot/riskdifflm_phase6/src/bridges6.py": {
+    "original_sha256": "b6244066475cb3e49774fe59c0483eb71a8499cfeb6665032d48222fa73a9bba",
+    "staged_sha256": "b6244066475cb3e49774fe59c0483eb71a8499cfeb6665032d48222fa73a9bba"
+  },
+  "RiskDiffLM_Paper_20261203/revision_final/source_snapshot/riskdifflm_phase7/src/controls7.py": {
+    "original_sha256": "ff334328c72dd66fb6f63a88cd0bed076975d190fb8dc2b3c5579d015c73e351",
+    "staged_sha256": "ff334328c72dd66fb6f63a88cd0bed076975d190fb8dc2b3c5579d015c73e351"
+  }
+}

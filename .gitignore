@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.npz
+*.pt
+*.pth
+*.zip
+*.csv
+results/
+authorized_bars/
